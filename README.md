@@ -9,20 +9,7 @@ I am Filjohn, a student building apps I actually use on my phone and laptop, plu
 ### Active apps
 
 <p align="left">
-  <a href="https://github.com/akoitolodi/notes-app">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/app-notes-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="assets/app-notes-light.svg">
-      <img alt="Notes by Bai: Offline notes app for Android, desktop, and web. Made for school, with exams and LAN sync." src="assets/app-notes-light.svg" width="408">
-    </picture>
-  </a>&nbsp;
-  <a href="https://github.com/akoitolodi/bailoader">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/app-bailoader-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="assets/app-bailoader-light.svg">
-      <img alt="Bailoader: Android fork of Mister Download Manager. Incognito browser and multi-part downloads." src="assets/app-bailoader-light.svg" width="408">
-    </picture>
-  </a>
+  <a href="https://github.com/akoitolodi/notes-app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/app-notes-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/app-notes-light.svg"><img alt="Notes by Bai: Offline notes app for Android, desktop, and web. Made for school, with exams and LAN sync." src="assets/app-notes-light.svg" width="416"></picture></a>&nbsp; <a href="https://github.com/akoitolodi/bailoader"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/app-bailoader-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/app-bailoader-light.svg"><img alt="Bailoader: Android fork of Mister Download Manager. Incognito browser and multi-part downloads." src="assets/app-bailoader-light.svg" width="416"></picture></a>
 </p>
 
 Latest releases for [Notes by Bai](https://github.com/akoitolodi/notes-app/releases/latest) and [Bailoader](https://github.com/akoitolodi/bailoader/releases/latest).
