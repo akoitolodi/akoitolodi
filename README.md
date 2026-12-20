@@ -13,19 +13,19 @@ I am Filjohn (`akoitolodi`), a student developer who builds apps I actually use 
 ### GitHub stats and languages
 
 <p align="left">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-card-dark.webp"><source media="(prefers-color-scheme: light)" srcset="assets/stats-card-light.webp"><img alt="GitHub stats: 69 shipped releases, 55+ commits, 6 public repos, member since Feb 2025" src="assets/stats-card-light.webp" width="416"></picture>&nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="assets/langs-card-dark.webp"><source media="(prefers-color-scheme: light)" srcset="assets/langs-card-light.webp"><img alt="Most used languages (active focus): JavaScript 38%, Luau 24%, Kotlin 16%, Rust 10%, Python 7%, HTML/CSS 5%" src="assets/langs-card-light.webp" width="416"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-card-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/stats-card-light.svg"><img alt="GitHub stats: 69 shipped releases, 55+ commits, 6 public repos, member since Feb 2025" src="assets/stats-card-light.svg" width="416"></picture>&nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="assets/langs-card-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/langs-card-light.svg"><img alt="Most used languages (active focus): JavaScript 38%, Luau 24%, Kotlin 16%, Rust 10%, Python 7%, HTML/CSS 5%" src="assets/langs-card-light.svg" width="416"></picture>
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-wave-dark.webp">
-  <source media="(prefers-color-scheme: light)" srcset="assets/activity-wave-light.webp">
-  <img alt="Shipping rhythm wave showing recent release and commit surges across Nov to Dec 2026" src="assets/activity-wave-light.webp" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-wave-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/activity-wave-light.svg">
+  <img alt="Shipping rhythm wave showing recent release and commit surges across Nov to Dec 2026" src="assets/activity-wave-light.svg" width="100%">
 </picture>
 
 ### Active apps
 
 <p align="left">
-  <a href="https://github.com/akoitolodi/notes-app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/app-notes-dark.webp"><source media="(prefers-color-scheme: light)" srcset="assets/app-notes-light.webp"><img alt="Notes by Bai: Offline notes for Android and web. Study videos, exams, and LAN sync." src="assets/app-notes-light.webp" width="416"></picture></a>&nbsp; <a href="https://github.com/akoitolodi/bailoader"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/app-bailoader-dark.webp"><source media="(prefers-color-scheme: light)" srcset="assets/app-bailoader-light.webp"><img alt="Bailoader: Android fork of Mister Download Manager. Incognito browser and multi-part grabs." src="assets/app-bailoader-light.webp" width="416"></picture></a>
+  <a href="https://github.com/akoitolodi/notes-app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/app-notes-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/app-notes-light.svg"><img alt="Notes by Bai: Offline notes for Android and web. Study videos, exams, and LAN sync." src="assets/app-notes-light.svg" width="416"></picture></a>&nbsp; <a href="https://github.com/akoitolodi/bailoader"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/app-bailoader-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/app-bailoader-light.svg"><img alt="Bailoader: Android fork of Mister Download Manager. Incognito browser and multi-part grabs." src="assets/app-bailoader-light.svg" width="416"></picture></a>
 </p>
 
 Latest releases for [Notes by Bai](https://github.com/akoitolodi/notes-app/releases/latest) and [Bailoader](https://github.com/akoitolodi/bailoader/releases/latest).
@@ -44,7 +44,7 @@ Routes Google Assistant video commands to TizenTube Cobalt on Google TV without 
 ### Tech stack
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dock-dark.webp">
-  <source media="(prefers-color-scheme: light)" srcset="assets/stack-dock-light.webp">
-  <img alt="Tech stack: JavaScript, Vite, Capacitor, Express, Android, Kotlin, Rust, Luau, Rojo, Python, Git" src="assets/stack-dock-light.webp" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dock-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/stack-dock-light.svg">
+  <img alt="Tech stack: JavaScript, Vite, Capacitor, Express, Android, Kotlin, Rust, Luau, Rojo, Python, Git" src="assets/stack-dock-light.svg" width="100%">
 </picture>
