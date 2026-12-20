@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 896 28" width="896" height="28" role="img" aria-label="">
+  <style><![CDATA[
+    @keyframes f-ra { 0%, 100% { transform: translateX(-8px); } 50% { transform: translateX(10px); } }
+    @keyframes f-rb { 0%, 100% { transform: translateX(9px); } 50% { transform: translateX(-9px); } }
+    .fa { animation: f-ra 7.2s ease-in-out infinite; }
+    .fb { animation: f-rb 8.6s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .fa, .fb { animation: none !important; }
+    }
+  ]]></style>
+  <rect width="896" height="28" fill="#FFFFFF"/>
+  <line x1="0" y1="6" x2="896" y2="6" stroke="#CFDCE5" stroke-width="1"/>
+  <rect x="0" y="5" width="44" height="2" fill="#1D4ED8"/>
+  <line class="fa" x1="140" y1="14" x2="212" y2="14" stroke="#7E98AD" stroke-width="1" stroke-linecap="round" opacity="0.28"/>
+  <line class="fb" x1="364" y1="14" x2="438" y2="14" stroke="#1D4ED8" stroke-width="1.1" stroke-linecap="round" opacity="0.28"/>
+  <line class="fa" x1="600" y1="14" x2="664" y2="14" stroke="#7E98AD" stroke-width="1" stroke-linecap="round" opacity="0.24"/>
+  <line class="fb" x1="788" y1="14" x2="824" y2="14" stroke="#DF8B22" stroke-width="1.1" stroke-linecap="round" opacity="0.40"/>
+  <line class="fa" x1="402" y1="21" x2="462" y2="21" stroke="#7E98AD" stroke-width="0.9" stroke-linecap="round" opacity="0.20"/>
+</svg>
